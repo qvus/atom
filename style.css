@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #121418;
+  color: #f4f6ff;
+  font:
+    14px -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  overflow: hidden;
+}
+canvas {
+  touch-action: none;
+  display: block;
+}
+header,
+nav,
+aside,
+footer,
+#people,
+section {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+header,
+nav,
+aside,
+footer,
+output {
+  position: fixed;
+}
+header {
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 14px 22px;
+  gap: 10px;
+  background: linear-gradient(#121418 50%, transparent);
+  pointer-events: none;
+}
+header button {
+  pointer-events: auto;
+}
+strong {
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+b {
+  margin-left: 10px;
+  border-left: 1px solid #383941;
+  padding: 4px 20px;
+  font-weight: 500;
+  font-size: 16px;
+}
+#people {
+  margin-left: auto;
+  margin-right: 12px;
+}
+#people button {
+  margin-left: -10px;
+  border-radius: 50%;
+  border: 3px solid #121418;
+  width: 38px;
+  height: 38px;
+  font-weight: bold;
+}
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  border-radius: 9px;
+  min-width: 36px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+button:hover {
+  background: #343942;
+}
+button.active {
+  background: #263e71;
+  color: #77a4ff;
+}
+#share,
+.blue {
+  background: #2865ff;
+  padding: 0 18px;
+  font-weight: 600;
+}
+nav,
+aside,
+footer,
+dialog,
+output {
+  background: #202329;
+  border: 1px solid #383c44;
+  color: inherit;
+  border-radius: 15px;
+  padding: 6px;
+  box-shadow: 0 6px 22px #0004;
+}
+nav {
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  flex-direction: column;
+}
+nav button {
+  width: 41px;
+  height: 41px;
+}
+footer {
+  right: 20px;
+  bottom: 20px;
+}
+aside[hidden] {
+  display: none;
+}
+output {
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  white-space: nowrap;
+}
+dialog {
+  width: min(360px, 90vw);
+  padding: 22px;
+}
+dialog::backdrop {
+  background: #0006;
+}
+h3 {
+  margin-top: 0;
+}
+textarea {
+  background: #15171b;
+  color: white;
+  padding: 12px;
+  border: 1px solid #454b56;
+  border-radius: 10px;
+  font: 16px inherit;
+  width: 100%;
+  height: 110px;
+  resize: vertical;
+}
+section {
+  margin: 15px 0;
+  gap: 10px;
+}
+section button {
+  min-width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+section .chosen {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+@media (max-width: 650px) {
+  b {
+    display: none;
+  }
+  header {
+    padding: 10px;
+  }
+  #share {
+    font-size: 0;
+    padding: 0 10px;
+    gap: 0;
+  }
+  nav {
+    left: 8px;
+  }
+  #people {
+    max-width: 44vw;
+    overflow: auto;
+    pointer-events: auto;
+    padding-left: 10px;
+  }
+}

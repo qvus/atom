@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Atom · Доска</title
+  ><link rel="stylesheet" href="/style.css" />
+  <canvas></canvas>
+  <header>
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="#5086ff">
+      <g transform="rotate(-36 18 18)">
+        <ellipse
+          cx="18"
+          cy="18"
+          rx="16"
+          ry="10"
+          fill="none"
+          stroke="#5086ff"
+          stroke-width="2"
+        />
+        <circle cx="2" cy="18" r="3" />
+        <circle cx="34" cy="18" r="3" />
+      </g></svg
+    ><strong>Atom</strong><b>Моя доска</b>
+    <div id="people"></div>
+    <button id="share">Поделиться</button>
+  </header>
+  <nav></nav>
+  <aside hidden></aside>
+  <footer></footer>
+  <output hidden></output>
+  <input
+    type="file"
+    hidden
+    accept="image/png,image/jpeg,image/webp,image/gif"
+  />
+  <dialog>
+    <form>
+      <h3></h3>
+      <textarea maxlength="5000" required></textarea>
+      <section></section>
+      <button type="button" id="cancel">Отмена</button>
+      <button class="blue">Готово</button>
+    </form>
+  </dialog>
+  <script src="/dist.js" defer></script>
+</html>
