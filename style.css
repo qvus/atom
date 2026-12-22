@@ -187,3 +187,174 @@ section .chosen {
     padding-left: 10px;
   }
 }
+[hidden] {
+  display: none !important;
+}
+#boards,
+#follow {
+  max-width: 21vw;
+  overflow: hidden;
+  white-space: nowrap;
+  display: block;
+  text-overflow: ellipsis;
+  padding: 0 12px;
+  background: #202329;
+}
+#follow {
+  color: #97baff;
+}
+#actions,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#people {
+  max-width: 24vw;
+  overflow: auto;
+  pointer-events: auto;
+  padding-left: 10px;
+}
+#people button {
+  padding: 0;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+#people img,
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.avatar {
+  width: 70px;
+  height: 70px;
+  align-self: center;
+}
+nav {
+  max-height: calc(100dvh - 106px);
+  overflow: auto;
+}
+nav button {
+  flex: none;
+}
+#panel {
+  width: min(460px, 94vw);
+  max-height: 82dvh;
+  overflow: auto;
+}
+#panel[open],
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#panel > * {
+  flex-shrink: 0;
+}
+#panel button {
+  background: #303641;
+  min-height: 38px;
+  height: auto;
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+#panel button:hover {
+  background: #414b60;
+}
+#panel button.blue {
+  background: #2865ff;
+}
+#panel input,
+#panel select {
+  background: #15171b;
+  border: 1px solid #454b56;
+  border-radius: 9px;
+  color: inherit;
+  padding: 10px;
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+}
+#panel h3,
+#panel p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+#panel p {
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+#panel small {
+  color: #afbbd1;
+  font-size: 13px;
+}
+.row {
+  justify-content: space-between;
+}
+.row span {
+  overflow-wrap: anywhere;
+}
+.row button {
+  flex: none;
+}
+article {
+  border-top: 1px solid #383c44;
+  padding: 14px 0;
+}
+article p,
+article button {
+  margin: 6px 5px 6px 0 !important;
+}
+.reply {
+  border-left: 2px solid #2865ff;
+  padding-left: 10px;
+}
+dialog output {
+  position: static;
+  transform: none;
+  display: block;
+  white-space: normal;
+  margin: 6px 0;
+}
+@media (max-width: 850px) {
+  header {
+    gap: 4px;
+    padding: 8px;
+  }
+  header strong,
+  header > svg {
+    display: none;
+  }
+  #actions {
+    gap: 0;
+  }
+  #people {
+    margin-right: 0;
+    max-width: 18vw;
+  }
+  #share {
+    font-size: 0;
+    gap: 0;
+    padding: 0 8px;
+  }
+  #follow {
+    position: fixed;
+    bottom: 15px;
+    left: 8px;
+    max-width: 40vw;
+  }
+  #boards {
+    padding: 0 6px;
+    max-width: 22vw;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+  .row input,
+  .row select {
+    flex: 1;
+    min-width: 116px !important;
+  }
+}

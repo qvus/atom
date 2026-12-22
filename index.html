@@ -21,7 +21,9 @@
         <circle cx="2" cy="18" r="3" />
         <circle cx="34" cy="18" r="3" />
       </g></svg
-    ><strong>Atom</strong><b>Моя доска</b>
+    ><strong>Atom</strong><button id="boards">Доски</button
+    ><button id="follow" hidden></button>
+    <div id="actions"></div>
     <div id="people"></div>
     <button id="share">Поделиться</button>
   </header>
@@ -43,5 +45,6 @@
       <button class="blue">Готово</button>
     </form>
   </dialog>
+  <dialog id="panel"></dialog>
   <script src="/dist.js" defer></script>
 </html>
